@@ -28,4 +28,4 @@ Showfolio is installed as an app from your browser — there is no separate app-
 - It works offline.
 - It updates itself next time it is opened while online.
 
-See also: [General usage and navigation](General-usage-and-navigation) and [FAQ / troubleshooting](FAQ-troubleshooting).
+See also: [General usage and navigation](General-usage-and-navigation) and [FAQ / troubleshooting](FAQ---troubleshooting).
