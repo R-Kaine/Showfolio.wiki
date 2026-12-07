@@ -32,4 +32,4 @@ This page covers how to generally use and navigate Showfolio day to day.
 
 - The settings that matter for day-to-day use.
 
-See also: [Export / Import](Export-Import), [Setting up shared folders for Android / PC](Setting-up-shared-folders-for-Android-PC), and [FAQ / troubleshooting](FAQ-troubleshooting).
+See also: [Export / Import](Export---Import), [Setting up shared folders for Android / PC](Setting-up-shared-folders-for-Android---PC), and [FAQ / troubleshooting](FAQ---troubleshooting).
