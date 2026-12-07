@@ -38,4 +38,4 @@ Step-by-step guidance for setting up a shared folder with Syncthing:
 3. Point Showfolio at that folder on each device.
 4. Let the folder finish syncing before opening Showfolio on the other device.
 
-See also: [Export / Import](Export-Import) and [FAQ / troubleshooting](FAQ-troubleshooting).
+See also: [Export / Import](Export---Import) and [FAQ / troubleshooting](FAQ---troubleshooting).
