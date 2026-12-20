@@ -22,55 +22,61 @@ This page is for Android and PC. iCloud is not covered here — it lives on the 
 
 The sync status in Library & sync tells you whether the folder is connected and when it last synced. If a device has been offline, open Showfolio online and tap Sync now to catch up.
 
+Before you edit: when you open Showfolio, check the sync pill says Synced before making changes. If it says Needs permission, tap the pill once to re-allow (Chrome on Android forgets the folder grant between launches), let it finish syncing, then edit. This avoids editing on top of a stale copy and most conflict prompts.
+
 ## Conflicts
 
-If you edit the same binder on two devices while they are offline from each other, Showfolio will not silently overwrite one with the other. The newest version goes live, and the other is kept as a **conflict copy**. Check the conflict copy, pick which version to keep, and delete the other. To avoid conflicts, do your main editing on one device, and let the other one catch up before you edit the same binder there.
+If you edit the same binder on two devices while they are offline from each other, Showfolio will not merge the two versions — it keeps both and asks you to choose. To avoid conflicts, let sync finish before you edit on another device.
 
 ## Google Drive
 
 ### On PC
+
 1. Install **Drive for desktop** from Google and sign in.
 2. In Drive for desktop, make a folder called `Showfolio` in My Drive.
-3. Let Drive finish syncing, then in Showfolio go to **Settings > Library & sync** and point it at that `Showfolio` folder.
+3. Let Drive finish syncing, then in Showfolio go to **Settings > Library & sync** and point it at that folder.
 4. Tap **Sync now**.
 
 ### On Android
+
 1. Install the **Google Drive** app and sign in with the same account.
 2. Make sure the same `Showfolio` folder exists in My Drive.
-3. In Showfolio, go to **Settings > Library & sync** and point it at that folder. On Android, Showfolio reaches the folder through the system file picker — pick the `Showfolio` folder in Drive.
+3. In Showfolio, go to **Settings > Library & sync** and point it at that folder. On Android, Showfolio can only reach folders it has been granted access to, so choose the folder through the system picker.
 4. Tap **Sync now**.
 
-Check the folder in the Drive app if binders are not appearing — if the files are not there, Drive has not synced them yet.
+Check the folder in the Drive app if binders are not appearing — if the files are not there, Drive has not finished syncing yet.
 
 ## Dropbox
 
 ### On PC
+
 1. Install **Dropbox** for desktop and sign in.
 2. In your Dropbox folder, make a folder called `Showfolio`.
-3. Let Dropbox finish syncing, then in Showfolio go to **Settings > Library & sync** and point it at that `Showfolio` folder.
+3. Let Dropbox finish syncing, then in Showfolio go to **Settings > Library & sync** and point it at that folder.
 4. Tap **Sync now**.
 
 ### On Android
+
 1. Install the **Dropbox** app and sign in with the same account.
 2. Make sure the same `Showfolio` folder exists.
-3. In Showfolio, go to **Settings > Library & sync** and point it at that folder through the system file picker.
+3. In Showfolio, go to **Settings > Library & sync** and point it at that folder through the system picker.
 4. Tap **Sync now**.
 
 ## Syncthing
 
 Syncthing syncs folders directly between your devices, with no cloud account in the middle.
 
-1. Install **Syncthing** on each device — on PC from syncthing.net, on Android from the Syncthing app.
+1. Install **Syncthing** on each device — on PC from syncthing.net, on Android from the Syncthing app store listing.
 2. On the first device, make a folder called `Showfolio` and add it to Syncthing.
-3. On the second device, accept the shared folder when Syncthing offers it, and point it at a local `Showfolio` folder there.
+3. On the second device, accept the shared folder when Syncthing offers it, and point it at a local `Showfolio` folder.
 4. Wait until Syncthing says the folder is up to date on both devices.
 5. In Showfolio on each device, go to **Settings > Library & sync** and point it at the local `Showfolio` folder.
 6. Tap **Sync now** on each device.
 
-Syncthing only syncs while both devices are on and reachable — if one is off or offline, the other waits until it comes back. That is normal.
+Syncthing only syncs while both devices are on and reachable — if one is off or offline, the other waits.
 
 ## Changing or stopping sync
 
 - **Change folder:** Settings > Library & sync > Change sync folder, and pick the new folder.
-- **Disconnect:** Settings > Library & sync > Disconnect. Your binders stay on the device — disconnecting does not delete them — but they will no longer sync. Export a backup before you disconnect, just in case.
-- **Browser prompts:** your browser may ask again for permission to use the folder, especially after an update or a long gap. That is the browser checking you still want Showfolio to use that folder — allow it, and it carries on.
+- **Disconnect:** Settings > Library & sync > Disconnect. Your binders stay on the device — disconnecting only stops the link to the folder.
+- **Browser prompts:** your browser may ask again for permission to use the folder, especially after updates. Allow it, then tap Sync now.
